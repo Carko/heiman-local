@@ -2,6 +2,12 @@
 
 100% local Home Assistant integration for **Heiman Sub-GHz RF Gateways** (`WS2GW-R`, `WS3GW-R`) and their paired RF safety/security sensors - **no Heiman cloud, no hardware opening, and no firmware flashing required**.
 
+## Screenshots
+
+| Gateway (`WS2GW-R` / Alpenluft `ISA-HUB01`) | Paired Smoke Alarm (`HM2SA-MA-W` / Alpenluft `ISA-10000`) |
+|---|---|
+| ![Heiman Gateway in Home Assistant](docs/gateway.png) | ![Heiman Smoke Alarm in Home Assistant](docs/smoke_alarm.png) |
+
 ## How It Works
 
 1. **Zero-opening BLE provisioning:** In BLE pairing mode (`HM`), the gateway broadcasts its `productId` (`AD 0x16`, UUID `0x3030`) and Wi-Fi MAC (`ScanResp AD 0xFF`). `heiman_local` derives the bootstrap AES-128-CBC key (`MD5(productId + mac)`) and runs `keygen → config(http, mqtt) → link(ssid, password)` over GATT `0xFFFF` (`0xFF01` / `0xFF03`) to point the gateway's MQTT client directly at your Home Assistant host.
