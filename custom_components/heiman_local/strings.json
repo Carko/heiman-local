@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Heiman Local Hub",
+        "description": "Start the local TLS MQTT server for Heiman WS2GW-R gateways. The gateway firmware connects on port 1884.",
+        "data": {
+          "bind_host": "Bind address",
+          "port": "TLS MQTT port (firmware default: 1884)"
+        }
+      },
+      "bluetooth_provision": {
+        "title": "Provision Heiman WS2GW-R over BLE",
+        "description": "Found gateway {mac} (Product ID {product_id}). Enter your Wi-Fi credentials and the LAN IP of this Home Assistant host so the gateway connects locally instead of to Heiman cloud.",
+        "data": {
+          "advertised_host": "Home Assistant LAN IP / hostname",
+          "wifi_ssid": "Wi-Fi SSID (2.4 GHz)",
+          "wifi_password": "Wi-Fi Password"
+        }
+      }
+    },
+    "error": {
+      "ble_not_found": "Gateway BLE device is no longer reachable. Put it back in pairing mode and retry.",
+      "provision_failed": "BLE provisioning failed. Check Home Assistant logs for details."
+    },
+    "abort": {
+      "single_instance_allowed": "Heiman Local hub is already configured.",
+      "not_supported": "BLE device is not a supported Heiman WS2GW-R gateway.",
+      "provisioned_existing_hub": "Gateway provisioned successfully! It will appear under the existing Heiman Local hub."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Provision Heiman WS2GW-R over BLE",
+        "description": "Select an advertising Heiman gateway (in BLE pairing mode) detected by Home Assistant Bluetooth / ESPHome Bluetooth Proxy.",
+        "data": {
+          "ble_address": "Discovered Gateway",
+          "advertised_host": "Home Assistant LAN IP / hostname",
+          "wifi_ssid": "Wi-Fi SSID (2.4 GHz)",
+          "wifi_password": "Wi-Fi Password"
+        }
+      }
+    },
+    "error": {
+      "ble_not_found": "Gateway BLE device is no longer reachable. Put it back in pairing mode and retry.",
+      "provision_failed": "BLE provisioning failed. Check Home Assistant logs for details."
+    },
+    "abort": {
+      "no_ble_gateways_found": "No Heiman gateways ('HM') are currently advertising in range of Home Assistant Bluetooth / ESPHome proxies. Put the gateway into BLE pairing mode and reopen Configure."
+    }
+  }
+}

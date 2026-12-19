@@ -1,0 +1,27 @@
+{
+  "domain": "heiman_local",
+  "name": "Heiman Local",
+  "bluetooth": [
+    {
+      "connectable": true,
+      "local_name": "HM",
+      "service_data_uuid": "00003030-0000-1000-8000-00805f9b34fb"
+    }
+  ],
+  "codeowners": [
+    "@Carko"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth_adapters"
+  ],
+  "documentation": "https://github.com/Carko/heiman-local",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Carko/heiman-local/issues",
+  "requirements": [
+    "bleak>=0.21.1",
+    "bleak-retry-connector>=3.4.0",
+    "cryptography>=41.0.0"
+  ],
+  "version": "0.1.0"
+}

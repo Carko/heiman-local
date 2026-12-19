@@ -1,0 +1,22 @@
+# Local runtime data (self-signed TLS certs, device registry)
+data/
+*.pem
+*.key
+registry.json
+registry.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

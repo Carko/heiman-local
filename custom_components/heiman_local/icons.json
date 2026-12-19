@@ -1,0 +1,166 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "smoke_alarm": {
+        "default": "mdi:smoke-detector-variant",
+        "state": {
+          "off": "mdi:smoke-detector-variant",
+          "on": "mdi:smoke-detector-variant-alert"
+        }
+      },
+      "co_alarm": {
+        "default": "mdi:molecule-co",
+        "state": {
+          "off": "mdi:check-circle",
+          "on": "mdi:molecule-co"
+        }
+      },
+      "heat_alarm": {
+        "default": "mdi:fire-alert",
+        "state": {
+          "off": "mdi:thermometer-check",
+          "on": "mdi:fire-alert"
+        }
+      },
+      "water_alarm": {
+        "default": "mdi:water-off",
+        "state": {
+          "off": "mdi:water-off",
+          "on": "mdi:water-alert"
+        }
+      },
+      "freezing_alarm": {
+        "default": "mdi:snowflake",
+        "state": {
+          "off": "mdi:snowflake",
+          "on": "mdi:snowflake-alert"
+        }
+      },
+      "contact": {
+        "default": "mdi:door-closed",
+        "state": {
+          "off": "mdi:door-closed",
+          "on": "mdi:door-open"
+        }
+      },
+      "motion": {
+        "default": "mdi:motion-sensor-off",
+        "state": {
+          "off": "mdi:motion-sensor-off",
+          "on": "mdi:motion-sensor"
+        }
+      },
+      "siren_active": {
+        "default": "mdi:bullhorn-outline",
+        "state": {
+          "off": "mdi:bullhorn-outline",
+          "on": "mdi:bullhorn"
+        }
+      },
+      "main_power": {
+        "default": "mdi:power-plug",
+        "state": {
+          "off": "mdi:power-plug-off",
+          "on": "mdi:power-plug"
+        }
+      },
+      "low_battery": {
+        "default": "mdi:battery-check",
+        "state": {
+          "off": "mdi:battery-check",
+          "on": "mdi:battery-alert"
+        }
+      },
+      "tamper": {
+        "default": "mdi:shield-check",
+        "state": {
+          "off": "mdi:shield-check",
+          "on": "mdi:alert-circle"
+        }
+      },
+      "fault": {
+        "default": "mdi:check-circle-outline",
+        "state": {
+          "off": "mdi:check-circle-outline",
+          "on": "mdi:alert-circle"
+        }
+      }
+    },
+    "button": {
+      "permit_join": {
+        "default": "mdi:access-point-plus"
+      },
+      "stop_join": {
+        "default": "mdi:access-point-off"
+      },
+      "mute": {
+        "default": "mdi:volume-mute"
+      },
+      "locate": {
+        "default": "mdi:radar"
+      },
+      "self_test": {
+        "default": "mdi:clipboard-check"
+      }
+    },
+    "sensor": {
+      "gateway_temperature": {
+        "default": "mdi:thermometer"
+      },
+      "gateway_humidity": {
+        "default": "mdi:water-percent"
+      },
+      "battery": {
+        "default": "mdi:battery"
+      },
+      "rssi": {
+        "default": "mdi:signal"
+      },
+      "signal_level": {
+        "default": "mdi:signal"
+      },
+      "temperature": {
+        "default": "mdi:thermometer"
+      },
+      "humidity": {
+        "default": "mdi:water-percent"
+      },
+      "co_concentration": {
+        "default": "mdi:molecule-co"
+      },
+      "smoke_value": {
+        "default": "mdi:smoke"
+      }
+    },
+    "switch": {
+      "light_switch": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "off": "mdi:lightbulb-off",
+          "on": "mdi:lightbulb-on"
+        }
+      },
+      "inter_alarm": {
+        "default": "mdi:alarm-light-outline",
+        "state": {
+          "off": "mdi:alarm-light-off-outline",
+          "on": "mdi:alarm-light"
+        }
+      },
+      "alarm_switch": {
+        "default": "mdi:bullhorn-outline",
+        "state": {
+          "off": "mdi:bullhorn-outline",
+          "on": "mdi:bullhorn"
+        }
+      },
+      "buzzer_enable": {
+        "default": "mdi:surround-sound",
+        "state": {
+          "off": "mdi:volume-off",
+          "on": "mdi:volume-high"
+        }
+      }
+    }
+  }
+}
